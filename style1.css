@@ -1,0 +1,142 @@
+*{
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #2b1d0fc9;
+    color: white;
+    height:100vh;
+    width:100%;
+}
+.head{
+    height:80px;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* for making header part responsive*/
+@media(max-width:1200px){
+    .head{
+        width:1200px;
+    }
+}
+.head1{
+    margin-right: 60px;
+    
+}
+.searchbox{
+    background-color: #eee;
+    width:300px;
+    height:35px;
+    border:none;
+    outline: none;
+    border-radius: 5px;
+    padding-left: 5px;
+    font-size: 18px;
+}
+h2{
+    margin-left: 10px;
+    
+}
+
+.search{
+    width:80px;
+    height:35px;
+    font-weight: 700;
+    border:none;
+    outline: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: rgba(255, 68, 0, 0.863);
+}
+.search:hover{
+    background-color: yellowgreen;
+    
+}
+.recipecontainer{
+    color:black;
+    text-align: center;
+    width:1000px;
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 200px;
+
+}
+
+img{
+    margin-top: 10px;
+    height:200px;
+}
+.view{
+    border: none;
+    outline: none;
+    background-color: rgba(255, 68, 0, 0.863);
+    width:150px;
+    height:35px;
+    font-weight: 700;
+    border-radius: 8px;
+    border:3px dashed black;
+    margin-bottom: 20px;
+    margin-left: 75px;
+    
+}
+.view:hover{
+    background-color: rgb(50, 205, 115);
+}
+
+.recipecontent{
+    background-color:rgba(255, 235, 205, 0.959);
+    color:black;
+    width:500px;
+    height: 300px;
+    border-radius: 15px;
+    position: fixed;/* since i want always this div comes at centre*/
+    top:30%;
+    left:35%;
+    overflow-y: scroll;/* imp step for not making content to flow outside the div*/
+    
+}
+.hide{
+    display: none;
+}
+.whole{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-right: 10px;
+    margin-left: 20px;
+    transition: transform 0.4s ease-in-out;/* transitions generally occur when we used them in hover or active state*/
+}
+.whole:hover{
+    transform: scale(1.050);/* important step*/
+}
+.myclass{
+    text-align: center;
+}
+.myclasses{
+    text-align: center;
+}
+.btn-close{
+    background-color:#eee;
+    color:black;
+    font-size: 14px;
+    font-weight: 700;
+    position: relative;
+    top:3px;
+    left: 450px;
+    cursor: pointer;
+}
+.mclass{
+    padding-left: 10px;
+    line-height: 30px;
+    white-space: pre-line;/* wherever there is fullstop there another line comes*/
+}
+
+
+
+
